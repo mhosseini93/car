@@ -6,6 +6,79 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
       "port": 3000
+    },
+    {
+      "name": "nest-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/car-backend", "run", "start:dev"],
+      "port": 4000
+    },
+    {
+      "name": "newsite-front",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/new-site/frontend", "run", "dev", "--", "-p", "3002"],
+      "port": 3002
+    },
+    {
+      "name": "newsite-back",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/new-site/backend", "run", "start:dev"],
+      "port": 4001
+    },
+    {
+      "name": "newproject-front",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/new-project/frontend", "run", "dev", "--", "-p", "3003"],
+      "port": 3003
+    },
+    {
+      "name": "newproject-back",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/new-project/backend", "run", "start:dev"],
+      "port": 4002
+    },
+    {
+      "name": "export-back",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/export-back", "run", "start:dev"],
+      "port": 4002
+    },
+    {
+      "name": "export-front",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/export-front", "run", "dev", "--", "-p", "3003"],
+      "port": 3003
+    },
+    {
+      "name": "ahan-back",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/ahanportal/backend", "run", "start:dev"],
+      "port": 4010
+    },
+    {
+      "name": "ahan-front",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/m.hosseini/Desktop/ahanportal/frontend", "run", "dev"],
+      "port": 3010
+    },
+    {
+      "name": "ao-api",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--dir", "C:\\Users\\m.hosseini\\Desktop\\ahanonline-site-api", "exec", "nest", "start", "--watch", "--watchAssets"],
+      "env": { "TZ": "UTC" },
+      "port": 1338
+    },
+    {
+      "name": "ao-site",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--dir", "C:/Users/m.hosseini/Desktop/ahanonline-site", "exec", "tsc-watch", "-p", "./tsconfig.json", "--onSuccess", "node ./dist/server.js"],
+      "port": 3000
+    },
+    {
+      "name": "ao-panel",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--dir", "C:/Users/m.hosseini/Desktop/ahanonline-site-panel", "dev"],
+      "port": 8000
     }
   ]
 }
